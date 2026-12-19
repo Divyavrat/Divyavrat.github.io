@@ -4,26 +4,30 @@
 
 # **Professional Summary**
 
-Sr. Software Engineer with 10+ years of experience leading teams and delivering over 100 projects for US and international clients. Expert in the MERN stack (React.js, Express, MongoDB) and leveraging AI assisted workflow (ChatGPT, Github Copilot, Gemini, Claude) for efficient full-stack development, prototyping, and code review.
+Sr. Software Engineer & System Architect with 10+ years of experience leading cross-functional teams and delivering over 100 enterprise and client projects serving 10M+ users. Expert in AI-accelerated full-stack development, modern MERN/TypeScript ecosystem (Next.js, Prisma, Express, Node.js), and robust testing/CI/CD pipelines. Proven track record in AI-first rapid prototyping, high-performance architecture, and streamlining development workflows to drive product delivery.
 
 # **Skills**
 
-* **Modern MERN stack \-** Next.js React.js, Node Express, MongoDB Prisma, Strict TS  
+* **Modern MERN & TypeScript Ecosystem \-** Next.js, React.js, Node.js, Express, MongoDB, Prisma, Strict TypeScript  
+* **Architecture & System Design \-** Scalable Microservices, API Design, High-Performance Database Modeling, Technical Leadership  
+* **AI-Accelerated Development & Prototyping \-** AI-first Rapid Prototyping, GitHub Copilot, ChatGPT, OpenAI Codex, Claude Code, Gemini CLI, Replit, Lovable, Windsurf, v0  
+* **DevOps, Cloud & Infrastructure \-** AWS, GCP, Docker, CI/CD Automation Pipelines, PostgreSQL, MySQL  
 * **Native \+ Hybrid Android development** \- Expo, React Native, Java  
 * **Programming-** C++, Core PHP,  Assembly 8086 OS Dev, HTML5 CSS3 JS \+ ESNext  
-* **Cloud, DevOps & Data**: AWS, GCP, Docker, SQL (PostgreSQL, MySQL), CI/CD Automation  
-* **AI tools \-** ChatGPT Codex, Github Copilot, Gemini CLI, Claude Code
+* **Testing & Quality Assurance \-** Jest, Cypress, Automated E2E & Unit Testing, Code Review Automation, VAPT
 
 # **Work Experience**
 
-## 2023 \- present
+## 2023 \- 2026
 
-### **Utility Tech Product MNC***\- Sr. Product Engineer – React*
+### [**SEW.AI**](http://SEW.AI) *\- Sr. Product Engineer – React*
 
 * Multiple team projects in the Utility sector for US, Australia, Canada and Asian clients.  
-* Training & Onboarding new joinees to work on legacy codebases  
-* New implementations of old features like Usage Graphs & Charts  
-* AI-assisted development workflow to boost productivity for code completion, reviews, debugging, documentations and task management leveraging Github Copilot, Chat GPT, Claude, Gemini CLI  
+* Training & Onboarding new joinees to work on legacy codebases.  
+* New implementations and maintain legacy features like Usage Graphs & Charts.  
+* Revived broken, slow features in Usage Analytics graphs into highly efficient, instant graphing solution to become the 3rd most requested feature by new clients.  
+* Create new automated testing using Jest & Cypress.  
+* AI-assisted development workflow to boost productivity for code completion, reviews, debugging, documentations and task management leveraging Github Copilot, Chat GPT, Claude, Gemini CLI.  
 * Tech Stack Used \- React, Redux, MongoDB, PostgreSQL
 
 ## 2021 \- 2023
@@ -155,7 +159,7 @@ Worked on Store / Delivery Retail with in-store Services
 * Worked in modules related to administration of appointments, customer management, order management.  
 * Building Node APIs for new features in development.
 
-### **Delhi Women World** *\- React JS,* tJS, MongoDB, Android
+### **Delhi Women World** *\- React JS,* MongoDB, Android
 
 Complete Wholesale Retailer solution
 
