@@ -84,6 +84,10 @@ Sr. Software Engineer & System Architect with 10+ years of experience leading cr
 
 # **Education**
 
+## 2026
+
+### **Vivekananda Global University, Jaipur** *\- MBA (IT)*
+
 ## 2014
 
 ### **WS Cube Infotech, Jodhpur** *\- Android Development Course*
